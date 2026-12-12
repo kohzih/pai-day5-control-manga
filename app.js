@@ -1,7 +1,7 @@
 'use strict';
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)];
 const dialog=$('dialog'), search=dialog.querySelector('input');
-$('.menu').onclick=()=>{dialog.showModal();search.focus()};
+all('.menu').forEach(button=>button.onclick=()=>{dialog.showModal();search.focus()});
 dialog.querySelector('button').onclick=()=>dialog.close();
 search.oninput=()=>{
  const q=search.value.trim().normalize('NFKC').toLowerCase();
