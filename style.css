@@ -57,3 +57,16 @@ dialog{background:var(--base);border:2px solid var(--ink);border-radius:14px;col
 @media(max-width:520px){.strip{grid-template-columns:1fr;gap:22px}figcaption{font-size:17px;padding:21px 16px 15px}.check h3{font-size:17px}.buttons button{padding:7px 9px}.tools>a{display:none}.bubble{font-size:19px}h2{font-size:clamp(22px,6.9vw,32px)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 nav .menu{align-self:center;padding:4px 11px;border:1px solid;border-radius:7px;margin:0 6px}@media(max-width:520px){nav .menu{padding:3px 6px;margin:0 4px}nav a{font-size:12px}}
+.takeaway,.checkup,.results{margin:32px 0 0;background:#fff0cb;padding:20px 26px;border-left:5px solid #edaa31}
+.takeaway{font-size:18px}.recap{padding:0;margin:12px 0 30px;list-style:none}
+.recap li{display:flex;align-items:flex-start;gap:20px;padding:22px 0;border-bottom:1px solid var(--line)}
+.recap li>span,#pid dt{background:var(--green);color:var(--base);font:900 18px/40px Arial;text-align:center;border-radius:50%;min-width:40px}
+.recap p,.checkup p{margin:6px 0}.recap a{font-weight:800;color:var(--green);text-decoration:underline;text-underline-offset:4px;font-size:14px}
+#pid{background:var(--green);color:white;padding:28px;border-radius:12px}
+#pid h3,#pid b{color:var(--yellow)}#pid dl{display:grid;grid-template-columns:40px 1fr;align-items:start;gap:17px;margin:24px 0}
+#pid dt{background:var(--yellow);color:var(--ink);font-size:22px}#pid dd{margin:0}
+#pid p{border-top:1px dashed #bddecb;padding-top:16px}
+.checkup strong{color:#923d20}.checkup h3{margin:6px 0}.checkup details{margin-top:12px;background:#fffdf6;padding:0 12px;border:none}
+.results{border-color:var(--green);background:#e7efe1}
+@media(max-width:710px){.recap li{gap:10px}.recap li>span{min-width:30px;font-size:15px;line-height:30px}.takeaway,.checkup,.results,#pid{padding:16px;font-size:16px}#pid dl{gap:14px 10px}#summary-title{font-size:clamp(20px,6.2vw,33px)}}
+@media(max-width:380px){nav a{font-size:11px}nav .menu{margin:0 3px;padding:3px 5px}}

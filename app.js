@@ -24,7 +24,7 @@ if(location.hash)requestAnimationFrame(()=>jumpTo(location.hash));
 function progress(){
  const top=scrollY, total=document.documentElement.scrollHeight-innerHeight;
  $('.progress').style.width=100*top/Math.max(total,1)+'%';
- let active=all('.episode').filter(e=>e.getBoundingClientRect().top<=120).length;
+ let active=all('.episode, #summary').filter(e=>e.getBoundingClientRect().top<=120).length;
  all('nav a').forEach((a,i)=>a.classList.toggle('active',active===i+1))
 }
 window.addEventListener('scroll',progress,{passive:true});progress();
